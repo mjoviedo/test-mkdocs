@@ -28,7 +28,7 @@ La mayoría de las lecciones del curso propone la lectura o visualización de ma
 ## 4. Comparte tu proceso de aprendizaje
 
 El aprendizaje siempre es mayor cuando se comparte. Al comentar tus procesos con otras personas tienes que elaborar tu propia versión de lo aprendido y allí puedes detectar puntos débiles o elaborar nuevas ideas poniendo en juego tu experiencia.
-Con el objetivo de facilitar un espacio para compartir, hemos creado una comunidad de Discord. Puedes aprender más en la sección [Comunidad](comunidad.md).
+Con el objetivo de facilitar un espacio para compartir, hemos creado una comunidad de Telegram. Puedes aprender más en la sección [Comunidad](comunidad.md).
 
 - Procura entrar a la comunidad al finalizar cada sesión de estudio.
 - Dentro de la comunidad habrá espacios dedicados a discutir los temas de cada capítulo. Participa, pon a prueba tus aprendizajes.
@@ -39,6 +39,6 @@ Con el objetivo de facilitar un espacio para compartir, hemos creado una comunid
 
 ## 5. Participa en la mejora del curso
 
-El campo de la IA está en constante transformación. Este proyecto integró esta realidad en su diseño, por lo que la currícula y el curso están construidos en un repositorio abierto y colaborativo. Cualquiera puede participar en su mejora y actualización. Más sobre esto en [Cómo contribuír](contribuir.md).
+El campo de la IA está en constante transformación. Este proyecto integró esta realidad en su diseño, por lo que la currícula y el curso están construidos en un repositorio abierto y colaborativo. Cualquiera puede participar en su mejora y actualización. Más sobre esto en [Cómo contribuir](contribuir.md).
 
 - Si detectas errores durante el cursado, tómate el tiempo de enviar tu contribución.
