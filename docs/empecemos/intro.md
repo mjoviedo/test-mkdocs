@@ -55,19 +55,19 @@ Cada **Módulo** se compone de ***Capítulos*** y estos, de ***Lecciones***. De 
             └ Lección 2
             └ Etc.
 
-- Los módulos son los grandes campos temáticos. Recomendamos seguirlos linealmente, pero no es indispensable.
+- Los *módulos* son los grandes campos temáticos. Recomendamos seguirlos linealmente, pero no es indispensable.
 
-- Los capítulos son los organizadores del aprendizaje. Al igual que las lecciones están pensados en una progresión por lo que recomendamos no saltearlos o dejarlos inconclusos.
+- Los *capítulos* son los organizadores del aprendizaje y están pensados en una progresión por lo que recomendamos no saltearlos o dejarlos inconclusos.
 
-- Las *lecciones* son el cuerpo principal de esta propuesta. Son básicamente una sistematización de contenidos abiertos producidos en otros contextos, didactizados en una progresión didáctica. Cada lección plantea un objetivo de aprendizaje, propone una serie de materiales de lectura/visualización obligatoria y finaliza con preguntas de control. 
+- Las *lecciones* son el cuerpo principal de esta propuesta. Son básicamente una sistematización de contenidos abiertos producidos en otros contextos, didactizados en una progresión didáctica. Cada lección plantea un objetivo de aprendizaje, propone una serie de materiales de lectura/visualización obligatoria y finaliza con preguntas de control. Al igual que los capítulos, las lecciones están pensadas en una progresión por lo que recomendamos no saltearlas o dejarlas inconclusas. 
 
-- En determinados momentos del curso se propone la realización de PROYECTOS, que consiste en trabajos personales por fuera de la plataforma de estudio. Estas instancias son sumamente relevantes para el éxito del curso.
+- En determinados momentos del curso se propone la realización de **proyectos**, que consisten en trabajos personales por fuera de la plataforma de estudio. Estas instancias son sumamente relevantes para el éxito del curso.
 
 ---
 
 ## Origen
 
-El proyecto se gesta en el [Área de Formación Docente y Producción Educativa de la Facultad de Ciencias Económicas UNC](https://www.eco.unc.edu.ar/fype/) donde, a partir de numerosas consultas de docentes por la irrupción de herramientas de IA generativa en las aulas, se comienzan a trabajar propuestas de formación y lineamientos pedagógicos.
+El proyecto se gesta en el [Área de Formación Docente y Producción Educativa de la Facultad de Ciencias Económicas UNC](https://www.eco.unc.edu.ar/fype/){target="_blank"} donde, a partir de numerosas consultas de docentes por la irrupción de herramientas de IA generativa en las aulas, se comienzan a trabajar propuestas de formación y lineamientos pedagógicos.
 
 Si bien la FCE, UNC y diferentes instituciones ya cuentan con vastos [antecedentes de formación](antecedentes.md), el carácter puntual de las mismas, su dinámica predominantemente sincrónica y la dispersión de sus registros limitan su llegada.
 

@@ -67,7 +67,7 @@ Más allá de las actividades puntuales que se plantean en distintas lecciones, 
 
 !!! example "Proyecto del módulo"
 	
-	Así como los exploradores de la antiguedad trazaron mapas con los hitos y las coordenadas de los elementos destacados de los nuevos territorios, te proponemos construir tu propio mapa. No se trata de un cuaderno de apuntes o un resumen del módulo, se trata de una herramienta que te permita orientar tu camino. 
+	Así como los exploradores de la antigüedad trazaron mapas con los hitos y las coordenadas de los elementos destacados de los nuevos territorios, te proponemos construir tu propio mapa. No se trata de un cuaderno de apuntes o un resumen del módulo, se trata de una herramienta que te permita orientar tu camino. 
 	
 	Guía personal para una nueva era
 	
